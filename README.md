@@ -28,4 +28,4 @@ Baixe o `index.html` e abra no navegador. Não precisa instalar nada nem de inte
 Excel (preparação e validação), HTML/CSS/JavaScript e apoio de IA na geração do código. Regras de negócio, validação dos números e cuidados com proteção de dados definidos pelo autor.
 
 ## Autor
-**[SEU NOME]** · [Seu cargo] · [LinkedIn](#)
+**[Thiago Camello]** · [Product Owner] · [LinkedIn](https://www.linkedin.com/in/thiagocamello/)
