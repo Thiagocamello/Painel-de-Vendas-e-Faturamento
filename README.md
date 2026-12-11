@@ -2,7 +2,7 @@
 
 > **Projeto de demonstração com dados fictícios.** Nomes e identificadores são inventados e não se referem a clientes ou empresas reais.
 
-**Demo interativa:** _cole aqui o link do GitHub Pages_
+**Demo interativa:** https://thiagocamello.github.io/Dashboard-de-Vendas-e-Faturamento/
 
 ## O que é
 Painel executivo em uma única página HTML para acompanhar vendas e a conversão em faturamento (vendido → emitido → faturado real), com filtros cruzados, funil, composição do retorno de cobrança e rankings (Top 10 pontos de venda e produtores).
@@ -28,4 +28,4 @@ Baixe o `index.html` e abra no navegador. Não precisa instalar nada nem de inte
 Excel (preparação e validação), HTML/CSS/JavaScript e apoio de IA na geração do código. Regras de negócio, validação dos números e cuidados com proteção de dados definidos pelo autor.
 
 ## Autor
-**[Thiago Camello]** · [Product Owner] · [LinkedIn](https://www.linkedin.com/in/thiagocamello/)
+**Thiago Camello** · Product Manager / Product Owner · [LinkedIn](https://www.linkedin.com/in/thiagocamello/)
